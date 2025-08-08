@@ -1,0 +1,66 @@
+Common Name	Botanical Name	Gujarati Name	Tags
+Money Plant	Epipremnum aureum	મની પ્લાન્ટ	Foliage, Climber
+Krushna Kamal / Passionflower	Passiflora incarnata	કૃષ્ણ કમળ	Flowering, Climber
+Hibiscus / China Rose	Hibiscus rosa-sinensis	જાસુદ	Flowering
+Allamanda / Golden Trumpet	Allamanda cathartica	એલમેન્ડા	Flowering, Climber
+Marigold	Tagetes erecta	ટાગરી	Flowering
+Night Jasmine	Cestrum nocturnum	રાતરાણી	Flowering, Fragrant
+Dracaena	Dracaena fragrans	ડ્રેસીના	Foliage
+Song of India	Dracaena reflexa	સોંગ ઑફ ઈન્ડિયા	Foliage
+Parijat	Nyctanthes arbor-tristis	પારિજાત	Flowering, Fragrant
+Sensitive Plant	Mimosa pudica	લાજામણી	Flowering, Medicinal
+Ixora / Jungle Geranium	Ixora coccinea	એગ્ઝોરા	Flowering
+Water Apple	Syzygium aqueum	વોટર એપલ	Fruit
+Phalsa	Grewia asiatica	ફલસા	Fruit
+Taiwan Pink Guava	Psidium guajava	તાઈવાન પિંક જામફડ	Fruit
+Khatumbda	Citrullus colocynthis	ખટુંબડા	Medicinal, Rare/Exotic
+Bullet Wood Tree	Mimusops elengi	બોરસલ્લી	Tree, Fragrant
+Wild Jujube	Ziziphus mauritiana var. acidic	ખાટીઆબલી	Fruit, Tree
+Jamun	Syzygium cumini	જાબુ	Fruit, Tree
+Date Palm	Phoenix dactylifera	ખારેક	Fruit, Palm
+Coconut	Cocos nucifera	નારિયેળ	Fruit, Palm
+Lemon	Citrus limon	લીંબુ	Fruit, Spice/Aromatic
+Sweet Lime	Citrus limetta	મોસંબી	Fruit
+Mandarin Orange	Citrus reticulata	સેતૂર	Fruit
+Custard Apple	Annona squamosa	સીતાફળ	Fruit
+Screw Pine	Pandanus odorifer	કેડ	Tree, Fragrant
+Sapodilla / Chikoo	Manilkara zapota	ચીકૂ	Fruit
+Indian Gooseberry / Amla	Phyllanthus emblica	આવલા	Fruit, Medicinal
+Oleander	Nerium oleander	કણેર	Flowering, Medicinal
+Papaya	Carica papaya	પપૈયા	Fruit
+Ashoka Tree	Polyalthia longifolia	આશોપલવ	Tree, Ornamental
+Gulmohar	Delonix regia	ગુલમોહર	Tree, Flowering
+Indian Almond	Terminalia catappa	બદામ	Tree, Fruit
+Drumstick Tree	Moringa oleifera	સરગવો	Tree, Medicinal
+Indian Jujube	Ziziphus mauritiana	બેર	Fruit, Tree
+Rose	Rosa spp.	ગુલાબ	Flowering, Fragrant
+Hibiscus	Hibiscus rosa-sinensis	જાસુદ	Flowering
+Holy Basil / Tulsi	Ocimum sanctum	તુલસી	Medicinal, Spice/Aromatic
+Vidhya	Unknown	વિધ્યા	Rare/Exotic
+Croton	Codiaeum variegatum	ક્રોટોન	Foliage
+Betel Leaf	Piper betle	નગરવેલ	Climber, Spice/Aromatic
+Tilak Tulsi	Ocimum tenuiflorum 'Tilak'	તિલક તુલસી	Medicinal, Spice/Aromatic
+Spider Plant	Chlorophytum comosum	સ્પાઈડર પ્લાન્ટ	Foliage
+Snake Plant	Sansevieria trifasciata	સ્નેક પ્લાન્ટ	Foliage
+Moses-in-the-Cradle	Tradescantia spathacea	રોહીઓ	Foliage
+Hawaiian Ti Plant	Cordyline fruticosa	એરેલિના	Foliage, Rare/Exotic
+Norfolk Island Pine	Araucaria heterophylla	ક્રિસમસ ટ્રી	Tree, Ornamental
+Desert Rose	Adenium obesum	એડેનિયમ	Flowering, Rare/Exotic
+Bougainvillea	Bougainvillea glabra	બોગનવેલ	Flowering, Climber
+Bhringraj	Eclipta prostrata	ભૃંગરાજ	Medicinal
+Safari Ficus	Ficus var.	સફારી ફિકસ	Foliage, Rare/Exotic
+White Lily	Lilium spp.	વ્હાઈટ લિલી	Flowering, Fragrant
+Marigold	Tagetes erecta	ટાગરી	Flowering
+Arabian Jasmine / Mogra	Jasminum sambac	મોગરો	Flowering, Fragrant
+Allspice	Pimenta dioica	ઑલ સ્પાઈસ	Spice/Aromatic
+Canna Lily	Canna indica	કન્ના	Flowering
+Butterfly Pea	Clitoria ternatea	અપરાજિતા	Flowering, Climber, Medicinal
+Crown of Thorns	Euphorbia milii	યુફોર્બિયા	Flowering, Rare/Exotic
+Rangoon Creeper	Quisqualis indica	મધુમાલતી	Flowering, Climber, Fragrant
+Spanish Jasmine	Jasminum grandiflorum	જાસ્મીન	Flowering, Fragrant
+Frangipani	Plumeria rubra	ચંપો	Flowering, Fragrant
+Table Palm	Chamaedorea elegans	ટેબલ પામ	Palm, Foliage
+Foxtail Palm	Wodyetia bifurcata	ફોક્સટેલ પામ	Palm, Ornamental
+Areca Palm	Dypsis lutescens	એરિકા પામ	Palm, Foliage
+Bottle Palm	Hyophorbe lagenicaulis	બોટલ પામ	Palm, Ornamental
+Weeping Fig	Ficus benjamina	ફિકસ	Tree, Foliage
