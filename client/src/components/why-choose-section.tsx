@@ -32,7 +32,7 @@ export default function WhyChooseSection() {
   ];
 
   return (
-    <section id="why-choose" className="py-20 nature-gradient text-white">
+    <section id="why-choose" className="py-20 text-white bg-gradient-to-br from-emerald-900 via-emerald-800 to-emerald-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16">
